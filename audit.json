@@ -1,0 +1,7 @@
+{
+  "origin": "https://example.com",
+  "source_urls": ["https://example.com/"],
+  "max_targets": 20,
+  "wait_selector": "body",
+  "source_urls_are_final": true
+}

@@ -1,0 +1,1 @@
+nstdata-ai-crawl==1.0.1

@@ -1,0 +1,11 @@
+{
+  "name": "rendered-link-audit",
+  "description": "Audit links from rendered documentation HTML with bounded same-origin checks, redirect records, and conservative anchor review.",
+  "topics": [
+    "python",
+    "documentation",
+    "link-checker",
+    "web-scraping",
+    "nstdata"
+  ]
+}

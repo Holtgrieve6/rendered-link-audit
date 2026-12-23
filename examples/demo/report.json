@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-23T08:18:07.790702+00:00",
+  "sources": [
+    {
+      "url": "http://127.0.0.1:53385/start",
+      "status": "accepted",
+      "source_url_evidence": "requested_source_url_assumed_final",
+      "effective_link_base": "http://127.0.0.1:53385/start",
+      "reason": "parsed",
+      "link_occurrences": 7
+    }
+  ],
+  "source_url_policy": {
+    "user_confirmed_final_direct_urls": true,
+    "source_final_url_verified_by_tool": false,
+    "source_redirects_supported": false
+  },
+  "limits": {
+    "max_targets": 10,
+    "max_redirects_per_target": 5,
+    "max_links_per_source": 500
+  },
+  "distinct_targets_attempted": 5,
+  "counts": {
+    "broken": 1,
+    "needs_review": 2,
+    "not_checked": 2,
+    "ok": 1,
+    "redirect": 1
+  },
+  "links": [
+    {
+      "source_url": "http://127.0.0.1:53385/start",
+      "link_number": 1,
+      "target_url": "http://127.0.0.1:53385/guide#install",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:53385/guide",
+      "redirects": [],
+      "status": "ok",
+      "reason": "http_ok",
+      "fragment": "found"
+    },
+    {
+      "source_url": "http://127.0.0.1:53385/start",
+      "link_number": 2,
+      "target_url": "http://127.0.0.1:53385/old-guide#install",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:53385/guide",
+      "redirects": [
+        {
+          "url": "http://127.0.0.1:53385/old-guide",
+          "http_status": 302,
+          "to": "http://127.0.0.1:53385/guide"
+        }
+      ],
+      "status": "redirect",
+      "reason": "http_ok",
+      "fragment": "found"
+    },
+    {
+      "source_url": "http://127.0.0.1:53385/start",
+      "link_number": 3,
+      "target_url": "http://127.0.0.1:53385/gone",
+      "http_status": 404,
+      "final_url": "http://127.0.0.1:53385/gone",
+      "redirects": [],
+      "status": "broken",
+      "reason": "http_not_found"
+    },
+    {
+      "source_url": "http://127.0.0.1:53385/start",
+      "link_number": 4,
+      "target_url": "http://127.0.0.1:53385/guide#future-section",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:53385/guide",
+      "redirects": [],
+      "status": "needs_review",
+      "reason": "fragment_not_observed"
+    },
+    {
+      "source_url": "http://127.0.0.1:53385/start",
+      "link_number": 5,
+      "target_url": "http://127.0.0.1:53385/restricted",
+      "http_status": 403,
+      "final_url": "http://127.0.0.1:53385/restricted",
+      "redirects": [],
+      "status": "needs_review",
+      "reason": "http_not_accepted"
+    },
+    {
+      "source_url": "http://127.0.0.1:53385/start",
+      "link_number": 6,
+      "target_url": "https://example.org/outside",
+      "status": "not_checked",
+      "reason": "outside_origin"
+    },
+    {
+      "source_url": "http://127.0.0.1:53385/start",
+      "link_number": 7,
+      "target_url": "[omitted invalid or disallowed URL]",
+      "status": "not_checked",
+      "reason": "disallowed_url"
+    }
+  ],
+  "mode": "local-fixture"
+}
